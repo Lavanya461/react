@@ -1,0 +1,11 @@
+select {
+  display: block;
+
+  margin: auto;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ddd;
+}
